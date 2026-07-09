@@ -3,12 +3,14 @@
 ## Weekly Workflow
 
 1. Pick one issue.
-2. Read prerequisites.
-3. Produce deliverable.
-4. Commit work.
-5. Answer reflection questions.
-6. Close issue.
-7. Update trackers.
+2. Open `ISSUE_LEARNING_PATHS.md`.
+3. Complete the first learning step.
+4. Read prerequisites.
+5. Draft the deliverable with a guided template.
+6. Commit work.
+7. Answer reflection questions.
+8. Close issue.
+9. Update trackers.
 
 ## Weekly Detail
 
@@ -18,9 +20,12 @@ Before starting, confirm:
 
 - Repository
 - Competency
+- First learning step
 - Deliverable
 - Definition of Done
 - Evidence location
+
+If you do not know how to fill a template section, do not skip straight to a final answer. Use the tips, examples, and references in the template to make a rough first draft.
 
 After finishing, update:
 

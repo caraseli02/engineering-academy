@@ -66,6 +66,7 @@ Goals:
 - Create eval test cases for AI classification quality.
 - Document provenance and user trust patterns.
 - Measure latency, cost, and quality trade-offs.
+- Use selected AI Engineering from Scratch lessons only when they support a real Academy issue.
 
 Target evidence:
 

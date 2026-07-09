@@ -14,6 +14,8 @@
 
 # Suggested reading
 
+# External curriculum resource
+
 # Goal
 
 # Acceptance criteria

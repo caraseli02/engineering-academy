@@ -25,15 +25,32 @@ This means the system prioritizes:
 
 The system favors artifact-based learning. A course only counts when it helps produce a real deliverable.
 
+## External Curriculum Resources
+
+External resources are used as inputs, not as the source of truth.
+
+Current primary AI resource:
+
+- [AI Engineering from Scratch](https://aiengineeringfromscratch.com/index.html#contents)
+
+Use it when a lesson directly supports an Academy issue, especially for AI Product Systems work such as evals, RAG, tool calling, memory, agents, provenance, and production AI behavior.
+
+Do not convert the Academy into a course checklist. The Academy stays issue-driven:
+
+```txt
+Real GitHub issue -> competency -> selected lesson -> artifact -> evidence -> reflection
+```
+
 ## Weekly Workflow
 
 1. Pick one issue from `ISSUE_INDEX.md`.
-2. Confirm the target competency and expected deliverable.
-3. Read only the prerequisites needed for the issue.
-4. Produce the artifact or code change.
-5. Commit the work in the relevant repository.
-6. Write a short reflection.
-7. Update `ISSUE_INDEX.md`, `EVIDENCE_LOG.md`, and `COMPETENCY_TRACKER.md`.
+2. Open `ISSUE_LEARNING_PATHS.md` and follow the first learning step.
+3. Confirm the target competency and expected deliverable.
+4. Read only the prerequisites needed for the issue.
+5. Draft the artifact using a guided template.
+6. Commit the work in the relevant repository.
+7. Write a short reflection.
+8. Update `ISSUE_INDEX.md`, `EVIDENCE_LOG.md`, and `COMPETENCY_TRACKER.md`.
 
 ## Monthly Workflow
 
@@ -51,6 +68,7 @@ Every issue should answer:
 - Which competency is this improving?
 - What artifact will prove progress?
 - Which repository does the work belong to?
+- Which external resource, if any, supports the work?
 - What trade-off or product judgment should I be able to defend afterward?
 
 Example:
